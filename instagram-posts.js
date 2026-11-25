@@ -24,7 +24,7 @@ const instagramPosts = [
     "brand": "YLA Metal"
   },
   {
-    "url": "https://www.instagram.com/p/DfHPkI5CJOq/",
+    "url": "https://www.instagram.com/reel/Df4bbAyDBqj",
     "brand": "YLA Metal"
   },
 
