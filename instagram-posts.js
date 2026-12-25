@@ -20,6 +20,10 @@ const instagramPosts = [
     "brand": "YLA Metal"
   },
   {
+    "url": "https://www.instagram.com/reel/DeY4kJHiUQm/?utm_source=ig_web_copy_link&hvrq=NTc4MTIwNjQ2YQ==",
+    "brand": "Ember Automotive"
+  },
+  {
     "url": "https://www.instagram.com/p/DfW0QvPlTTW/?evlk=MTQ4NWFzemh1NmpqNQ%3D%3D",
     "brand": "YLA Metal"
   },
