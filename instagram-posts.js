@@ -8,7 +8,7 @@ const instagramPosts = [
     "brand": "Dawlati UAE"
   },
   {
-    "url": "https://www.instagram.com/dawlatiuae/reel/DhDdS81RCwY",
+    "url": "https://www.instagram.com/reel/DhDdS81RCwY/?utm_source=ig_web_copy_link&gwpx=NTc4MTIwNjQ2YQ==",
     "brand": "Dawlati UAE"
   },
   {
